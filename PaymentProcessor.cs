@@ -2,7 +2,7 @@
 
 abstract class PaymentProcessor
 {
-    protected double Amount;
+    protected double Amount { get; set; }
 
     public PaymentProcessor(double amount)
     {
